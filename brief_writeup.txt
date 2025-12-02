@@ -1,0 +1,7 @@
+Brief Wireframe Writeup
+
+This assignment includes two wireframes:
+- Mobile version layout
+- Desktop version layout
+
+Each wireframe shows a simplified structure with header, content blocks, and page sections.
